@@ -18,6 +18,7 @@ import java.util.List;
 public class CorsConfig implements WebMvcConfigurer {
 
     private static final List<String> ORIGENES = List.of(
+            "https://nombrerepositoriofrontend.onrender.com",
             "http://localhost:5173",
             "http://127.0.0.1:5173",
             "http://localhost:3000",
